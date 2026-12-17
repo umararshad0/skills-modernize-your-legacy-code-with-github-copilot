@@ -1,5 +1,8 @@
 # COBOL Accounting System Test Plan
 
+This plan covers the menu, balance, credit, debit, insufficient-funds, and
+exit behavior of the current COBOL implementation.
+
 | Test Case ID | Test Case Description | Pre-conditions | Test Steps | Expected Result | Actual Result | Status (Pass/Fail) | Comments |
 |---|---|---|---|---|---|---|---|
 | TC-001 | Initial balance is $1000.00 | Application started | 1. Choose `1` to view balance | Balance displays `1000.00` | | | |
