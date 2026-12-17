@@ -17,6 +17,7 @@ test('credit adds to the balance', () => {
   const system = new AccountingSystem();
   const result = system.credit('250.50');
   assert.equal(result.success, true);
+  assert.equal(result.message, 'Amount credited. New balance: 1250.50');
   assert.equal(formatBalance(result.balanceCents), '1250.50');
 });
 
@@ -24,6 +25,7 @@ test('debit subtracts when funds are sufficient', () => {
   const system = new AccountingSystem();
   const result = system.debit('400.25');
   assert.equal(result.success, true);
+  assert.equal(result.message, 'Amount debited. New balance: 599.75');
   assert.equal(formatBalance(result.balanceCents), '599.75');
 });
 
