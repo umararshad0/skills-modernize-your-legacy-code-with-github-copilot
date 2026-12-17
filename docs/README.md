@@ -6,6 +6,9 @@ The legacy application manages a single in-memory student account balance.
 It starts with a balance of `1000.00` and provides a menu for viewing,
 crediting, and debiting the account.
 
+The documentation covers the three COBOL programs, the account operations,
+and the business rules that the Node.js replacement must preserve.
+
 ## COBOL files
 
 ### `main.cob`
